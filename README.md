@@ -237,9 +237,9 @@ GPT 6-sol-high           58 mins             █░░░░░░░░░░�
 
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-571%20hrs%2018%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-571%20hrs%2046%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-528%20hrs%2044%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-531%20hrs%209%20mins-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-54.16%20million%20lines%20of%20code-blue?style=flat)
 
@@ -247,7 +247,7 @@ GPT 6-sol-high           58 mins             █░░░░░░░░░░�
 
 > 📦 193.3 kB Used in GitHub's Storage 
  > 
-> 🏆 2,733 Contributions in the Year 2026
+> 🏆 2,737 Contributions in the Year 2026
  > 
 > 💼 Opted to Hire
  > 
@@ -258,15 +258,15 @@ GPT 6-sol-high           58 mins             █░░░░░░░░░░�
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                1711 commits        █░░░░░░░░░░░░░░░░░░░░░░░░   05.36 % 
-🌆 Daytime                11581 commits       █████████░░░░░░░░░░░░░░░░   36.28 % 
-🌃 Evening                11813 commits       █████████░░░░░░░░░░░░░░░░   37.00 % 
+🌞 Morning                1712 commits        █░░░░░░░░░░░░░░░░░░░░░░░░   05.36 % 
+🌆 Daytime                11581 commits       █████████░░░░░░░░░░░░░░░░   36.27 % 
+🌃 Evening                11816 commits       █████████░░░░░░░░░░░░░░░░   37.01 % 
 🌙 Night                  6820 commits        █████░░░░░░░░░░░░░░░░░░░░   21.36 % 
 ```
 📅 **I'm Most Productive on Saturday** 
 
 ```text
-Monday                   2688 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   08.42 % 
+Monday                   2692 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   08.43 % 
 Tuesday                  3406 commits        ███░░░░░░░░░░░░░░░░░░░░░░   10.67 % 
 Wednesday                3530 commits        ███░░░░░░░░░░░░░░░░░░░░░░   11.06 % 
 Thursday                 2717 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   08.51 % 
@@ -282,52 +282,52 @@ Sunday                   8262 commits        ██████░░░░░�
 🕑︎ Time Zone: Asia/Kolkata
 
 💬 Programming Languages: 
-Other                    14 hrs 8 mins       █████████░░░░░░░░░░░░░░░░   36.47 % 
-TypeScript               11 hrs 30 mins      ███████░░░░░░░░░░░░░░░░░░   29.69 % 
-Markdown                 8 hrs 50 mins       ██████░░░░░░░░░░░░░░░░░░░   22.82 % 
-Bash                     59 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.55 % 
-JavaScript               56 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.43 % 
+Other                    17 hrs 5 mins       ████████████░░░░░░░░░░░░░   46.03 % 
+Markdown                 8 hrs 42 mins       ██████░░░░░░░░░░░░░░░░░░░   23.45 % 
+TypeScript               8 hrs 14 mins       ██████░░░░░░░░░░░░░░░░░░░   22.21 % 
+HTML                     38 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.72 % 
+Git Config               31 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.41 % 
 
 🔥 Editors: 
-Claude Code              19 hrs 14 mins      ████████████░░░░░░░░░░░░░   49.62 % 
-Chrome                   15 hrs 39 mins      ██████████░░░░░░░░░░░░░░░   40.39 % 
-Codex Vscode             1 hr 55 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.96 % 
-Slack                    59 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.55 % 
-VS Code                  37 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.61 % 
+Claude Code              18 hrs 18 mins      ████████████░░░░░░░░░░░░░   49.32 % 
+Chrome                   15 hrs 15 mins      ██████████░░░░░░░░░░░░░░░   41.10 % 
+Codex Vscode             1 hr 55 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.18 % 
+Slack                    49 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.24 % 
+VS Code                  30 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.38 % 
 
 🐱‍💻 Projects: 
-urbanarena               13 hrs 23 mins      █████████░░░░░░░░░░░░░░░░   34.52 % 
-Imo-Recharge             7 hrs 31 mins       █████░░░░░░░░░░░░░░░░░░░░   19.39 % 
-urban-arena              5 hrs 31 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.26 % 
-studentsenior-frontend-ne4 hrs 2 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.40 % 
-allmight-samples         2 hrs 26 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.30 % 
+urbanarena               15 hrs 56 mins      ███████████░░░░░░░░░░░░░░   42.94 % 
+Imo-Recharge             7 hrs 2 mins        █████░░░░░░░░░░░░░░░░░░░░   18.98 % 
+studentsenior-frontend-ne4 hrs 23 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.84 % 
+urban-arena              4 hrs 21 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.72 % 
+system_design_full_guide 1 hr 50 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.96 % 
 
 💻 Operating System: 
-Mac                      38 hrs 46 mins      █████████████████████████   100.00 % 
+Mac                      37 hrs 6 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 23 hrs 35 mins (60.85%)
+⏱ AI Coding Time: 22 hrs 37 mins (60.94%)
 
-✍️ 23,217 lines written by AI, 8 lines written by hand (99.97% AI-written)
+✍️ 18,655 lines written by AI, 6 lines written by hand (99.97% AI-written)
 
-🔤 24,865,842 Input Tokens, 4,706,003 Output Tokens
+🔤 28,988,915 Input Tokens, 4,817,929 Output Tokens
 
-💵 $525.05 Estimated AI Cost This Week
+💵 $527.84 Estimated AI Cost This Week
 
-🧠 34 AI Sessions, 343 AI Prompts
+🧠 35 AI Sessions, 340 AI Prompts
 
-Opus                     20,350 lines        █████████████████████░░░░   85.22 % 
-Fable                    2,703 lines         ███░░░░░░░░░░░░░░░░░░░░░░   11.32 % 
-GPT                      825 lines           █░░░░░░░░░░░░░░░░░░░░░░░░   03.46 % 
+Opus                     18,382 lines        ████████████████████████░   94.37 % 
+GPT                      825 lines           █░░░░░░░░░░░░░░░░░░░░░░░░   04.24 % 
+Fable                    271 lines           ░░░░░░░░░░░░░░░░░░░░░░░░░   01.39 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 99.97% of written lines came from AI
-📚 Verbose Prompter — average 1,573 characters per prompt
+📚 Verbose Prompter — average 1,706 characters per prompt
 🔁 Iterative Prompter — average 10 prompts per session
-🚀 High AI Trust — 0.05% of changed lines were hand-edited
+🚀 High AI Trust — 0.06% of changed lines were hand-edited
 ```
 
 **I Mostly Code in JavaScript** 
@@ -343,7 +343,7 @@ Python                   1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 30/11/2026 00:44:20 UTC
+ Last Updated on 01/12/2026 08:48:00 UTC
 <!--END_SECTION:waka-->
 
 ## 📫 Connect With Me

@@ -1,22 +1,24 @@
 <div align="center">
   
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=2,12,30&height=180&section=header&text=Mohd%20Rafey%20Shaikh&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Full%20Stack%20Developer%20%7C%20Software%20Engineer%20%7C%20Problem%20Solver&descAlignY=52&descSize=18" width="100%"/>
+  <a href="https://rafey.space">
+    <img src="./assets/banner.png" alt="Mohd Rafey Shaikh, Software Engineer at Ethara AI and founder of StudentSenior" width="100%"/>
+  </a>
 
 <a href="https://git.io/typing-svg">
-  <img
-    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1200&color=38BDF8&center=true&vCenter=true&repeat=true&width=650&height=45&lines=I+build+scalable+products.;I+build+stunning+interfaces.;I+build+powerful+backends.;I+build+amazing+experiences."
-    alt="Typing SVG"
-  />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Geist+Mono&weight=500&size=22&duration=3000&pause=1200&color=FFB4A9&center=true&vCenter=true&repeat=true&width=650&height=45&lines=I+build+student+platforms.;I+build+Play+Store+apps.;I+build+open-source+tools.;I+build+offline-first+apps." />
+    <img src="https://readme-typing-svg.demolab.com?font=Geist+Mono&weight=500&size=22&duration=3000&pause=1200&color=B3332C&center=true&vCenter=true&repeat=true&width=650&height=45&lines=I+build+student+platforms.;I+build+Play+Store+apps.;I+build+open-source+tools.;I+build+offline-first+apps." alt="I build student platforms, Play Store apps, open-source tools and offline-first apps." />
+  </picture>
 </a>
 
 
 
   <p>
-    <img src="https://komarev.com/ghpvc/?username=mohdrafey1&color=38BDF8&style=for-the-badge&label=PROFILE+VIEWS&base=10000" alt="Profile Views" />
+    <img src="https://komarev.com/ghpvc/?username=mohdrafey1&color=b3332c&style=for-the-badge&label=PROFILE+VIEWS&base=10000" alt="Profile Views" />
     <a href="https://github.com/mohdrafey1?tab=followers">
-      <img src="https://img.shields.io/github/followers/mohdrafey1?label=Followers&style=for-the-badge&color=38BDF8&labelColor=000000" alt="GitHub Followers" />
+      <img src="https://img.shields.io/github/followers/mohdrafey1?label=Followers&style=for-the-badge&color=b3332c&labelColor=1a0b0a" alt="GitHub Followers" />
     </a>
-    <img src="https://img.shields.io/github/stars/mohdrafey1?label=Stars&style=for-the-badge&color=38BDF8&labelColor=000000" alt="GitHub Stars" />
+    <img src="https://img.shields.io/github/stars/mohdrafey1?label=Stars&style=for-the-badge&color=b3332c&labelColor=1a0b0a" alt="GitHub Stars" />
   </p>
 
 </div>
@@ -25,22 +27,31 @@
 
 ## 👨‍💻 About Me
 
--   🔭 Currently working on an exciting web application project 🚀
--   🌱 Always expanding my knowledge in cloud technologies and microservices
--   💬 Ask me anything about MERN stack development
+-   💼 Software Engineer at **Ethara AI** (May 2026 – present)
+-   🚀 Founder of **[StudentSenior](https://studentsenior.com)**, an education platform with 30K+ users
+-   📱 Apps on Google Play with **7K+ downloads** between them
+-   🎓 B.Tech CSE, Integral University, Lucknow (CGPA 9.10, 2026)
+-   🌐 Portfolio: **[rafey.space](https://rafey.space)**
 -   ⚡ Fun fact: I debug code faster with chai ☕
 
-## 🎯 2026 Goals
+## 🛠️ Things I've Built
 
--   🌐 Launch 2 major full-stack projects
--   📖 Deep dive into Devops
+| Project | What it is |
+|---|---|
+| [**Waqt**](https://github.com/mohdrafey1/Waqt) | Free, self-hosted WakaTime alternative on Cloudflare Workers + D1, with AI coding insights. The stats below come from it. |
+| [**Passcard Store**](https://github.com/mohdrafey1/passcard-store) | Fully offline password and card vault for Android: AES-256-GCM, Argon2id, Keystore-backed fingerprint unlock. [On Google Play](https://passcard.rafey.space). |
+| [**StudentSenior**](https://studentsenior.com) | Notes, PYQs, mentorship and a marketplace for college students. 30K+ users, 1.38M+ Google impressions. Next.js, Node.js, AWS, GCP. |
+| [**Puzzle Arrow**](https://github.com/mohdrafey1/puzzle-arrow) | Open-source puzzle game with 1,500 levels and a level editor. 5,000+ organic downloads. React Native + Expo. |
+| [**Roomio**](https://roomio.rafey.space) | Shared expense tracker for flatmates, with real-time sync and PDF exports. React Native + Firebase. |
+| [**System Design: The Complete Guide**](https://github.com/mohdrafey1/system_design_full_guide) | Open-source book from first principles. 62 of 118 chapters written. |
+| [**Java OOPs + DSA**](https://github.com/mohdrafey1/Java-DSA) | Beginner-to-advanced course: 20 chapters, 321 practice questions with hints and solutions. |
 
 <br>
 
 ## 🚀 Tech Stack
 
 <!-- Languages -->
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=2,12,30&height=40&section=header&text=💻%20Programming%20Languages&fontSize=20&fontColor=fff&fontAlignY=55" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1a0b0a,100:b3332c&height=40&section=header&text=💻%20Programming%20Languages&fontSize=20&fontColor=f4efec&fontAlignY=55" width="100%"/>
 
 <div align="center"><br/>
 <table>
@@ -55,7 +66,7 @@
 ---
 
 <!-- Frontend -->
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=2,12,30&height=40&section=header&text=🎨%20Frontend%20Development&fontSize=20&fontColor=fff&fontAlignY=55" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1a0b0a,100:b3332c&height=40&section=header&text=🎨%20Frontend%20Development&fontSize=20&fontColor=f4efec&fontAlignY=55" width="100%"/>
 
 <div align="center"><br/>
 <table>
@@ -77,7 +88,7 @@
 ---
 
 <!-- Backend -->
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=2,12,30&height=40&section=header&text=⚙️%20Backend%20Development&fontSize=20&fontColor=fff&fontAlignY=55" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1a0b0a,100:b3332c&height=40&section=header&text=⚙️%20Backend%20Development&fontSize=20&fontColor=f4efec&fontAlignY=55" width="100%"/>
 
 <div align="center"><br/>
 <table>
@@ -91,7 +102,7 @@
 ---
 
 <!-- Databases -->
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=2,12,30&height=40&section=header&text=🗄️%20Databases&fontSize=20&fontColor=fff&fontAlignY=55" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1a0b0a,100:b3332c&height=40&section=header&text=🗄️%20Databases&fontSize=20&fontColor=f4efec&fontAlignY=55" width="100%"/>
 
 <div align="center"><br/>
 <table>
@@ -108,7 +119,7 @@
 ---
 
 <!-- Cloud & Hosting -->
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=2,12,30&height=40&section=header&text=💻%20Cloud%20Hosting&fontSize=20&fontColor=fff&fontAlignY=55" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1a0b0a,100:b3332c&height=40&section=header&text=💻%20Cloud%20Hosting&fontSize=20&fontColor=f4efec&fontAlignY=55" width="100%"/>
 
 <div align="center"><br/>
 <table>
@@ -125,7 +136,7 @@
 ---
 
 <!-- Others -->
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=2,12,30&height=40&section=header&text=🎨%20Other%20Tools&fontSize=20&fontColor=fff&fontAlignY=55" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1a0b0a,100:b3332c&height=40&section=header&text=🎨%20Other%20Tools&fontSize=20&fontColor=f4efec&fontAlignY=55" width="100%"/>
 
 <div align="center"><br/>
 <table>
@@ -143,7 +154,7 @@
 ---
 
 <!-- Mobile App Development (LAST) -->
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=2,12,30&height=40&section=header&text=📱%20Mobile%20App%20Development&fontSize=20&fontColor=fff&fontAlignY=55" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1a0b0a,100:b3332c&height=40&section=header&text=📱%20Mobile%20App%20Development&fontSize=20&fontColor=f4efec&fontAlignY=55" width="100%"/>
 
 <div align="center"><br/>
 <table>
@@ -158,23 +169,23 @@
 <br>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=mohdrafey1&theme=radical&hide_border=true" />
+  <img src="https://streak-stats.demolab.com?user=mohdrafey1&hide_border=true&border_radius=18&background=0E0C0C&stroke=262020&ring=B3332C&fire=FFB4A9&currStreakNum=F4EFEC&sideNums=F4EFEC&currStreakLabel=FFB4A9&sideLabels=CFC6C3&dates=A39B98" />
 </p>
 
 <!-- Coding activity from Waqt, my self-hosted coding time tracker: https://github.com/mohdrafey1/waqt -->
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=2,12,30&height=40&section=header&text=⏱️%20Coding%20Activity&fontSize=20&fontColor=fff&fontAlignY=55" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1a0b0a,100:b3332c&height=40&section=header&text=⏱️%20Coding%20Activity&fontSize=20&fontColor=f4efec&fontAlignY=55" width="100%"/>
 
 <p align="center">
   <a href="https://waqt.rafey.space/profile/">
-    <img src="https://waqt.rafey.space/card/stats.svg?range=last_30_days&theme=dark&accent=38bdf8&hide_border=true" alt="Coding stats for the last 30 days" />
+    <img src="https://waqt.rafey.space/card/stats.svg?range=last_30_days&theme=dark&accent=e5484d&hide_border=true" alt="Coding stats for the last 30 days" />
   </a>
   <a href="https://waqt.rafey.space/profile/">
-    <img src="https://waqt.rafey.space/card/languages.svg?range=last_30_days&layout=compact&theme=dark&accent=38bdf8&hide_border=true" alt="Top languages in the last 30 days" />
+    <img src="https://waqt.rafey.space/card/languages.svg?range=last_30_days&layout=compact&theme=dark&accent=e5484d&hide_border=true" alt="Top languages in the last 30 days" />
   </a>
 </p>
 <p align="center">
   <a href="https://waqt.rafey.space/profile/">
-    <img src="https://waqt.rafey.space/card/heatmap.svg?theme=dark&accent=38bdf8&hide_border=true" alt="Coding activity over the last year" />
+    <img src="https://waqt.rafey.space/card/heatmap.svg?theme=dark&accent=e5484d&hide_border=true" alt="Coding activity over the last year" />
   </a>
 </p>
 
@@ -347,17 +358,20 @@ Python                   1 repo              ░░░░░░░░░░░�
 ## 📫 Connect With Me
 
 <p align="center">
+  <a href="https://rafey.space" target="_blank">
+    <img src="https://img.shields.io/badge/-rafey.space-b3332c?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPGcgZmlsbD0iI2Y0ZWZlYyIgZmlsbC1vcGFjaXR5PSIuNDUiPjxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSI2IiBoZWlnaHQ9IjYiIHJ4PSIxLjMiLz48cmVjdCB4PSI5IiB5PSIxIiB3aWR0aD0iNiIgaGVpZ2h0PSI2IiByeD0iMS4zIi8%2BPHJlY3QgeD0iMTciIHk9IjEiIHdpZHRoPSI2IiBoZWlnaHQ9IjYiIHJ4PSIxLjMiLz48cmVjdCB4PSIxIiB5PSI5IiB3aWR0aD0iNiIgaGVpZ2h0PSI2IiByeD0iMS4zIi8%2BPHJlY3QgeD0iMTciIHk9IjkiIHdpZHRoPSI2IiBoZWlnaHQ9IjYiIHJ4PSIxLjMiLz48cmVjdCB4PSIxIiB5PSIxNyIgd2lkdGg9IjYiIGhlaWdodD0iNiIgcng9IjEuMyIvPjxyZWN0IHg9IjkiIHk9IjE3IiB3aWR0aD0iNiIgaGVpZ2h0PSI2IiByeD0iMS4zIi8%2BPHJlY3QgeD0iMTciIHk9IjE3IiB3aWR0aD0iNiIgaGVpZ2h0PSI2IiByeD0iMS4zIi8%2BPC9nPjxyZWN0IHg9IjkiIHk9IjkiIHdpZHRoPSI2IiBoZWlnaHQ9IjYiIHJ4PSIxLjMiIGZpbGw9IiNmNGVmZWMiLz48L3N2Zz4%3D" alt="Portfolio" />
+  </a>
   <a href="https://www.linkedin.com/in/mohdrafey1" target="_blank">
-    <img src="https://img.shields.io/badge/-LinkedIn-0077B5?style=for-the-badge&logo=Linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/-LinkedIn-1c1717?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2ZmYjRhOSIgZD0iTTIwLjQ1IDIwLjQ1aC0zLjU2di01LjU3YzAtMS4zMy0uMDMtMy4wNC0xLjg1LTMuMDQtMS44NSAwLTIuMTQgMS40NS0yLjE0IDIuOTR2NS42N0g5LjM1VjloMy40MXYxLjU2aC4wNWMuNDgtLjkgMS42NC0xLjg1IDMuMzctMS44NSAzLjYgMCA0LjI3IDIuMzcgNC4yNyA1LjQ2djYuMjh6TTUuMzQgNy40M2EyLjA2IDIuMDYgMCAxIDEgMC00LjEzIDIuMDYgMi4wNiAwIDAgMSAwIDQuMTN6TTcuMTIgMjAuNDVIMy41NlY5aDMuNTZ2MTEuNDV6Ii8%2BPC9zdmc%2B" alt="LinkedIn" />
   </a>
   <a href="mailto:mohdrafey600@gmail.com" target="_blank">
-    <img src="https://img.shields.io/badge/-Gmail-D14836?style=for-the-badge&logo=Gmail&logoColor=white" alt="Gmail" />
+    <img src="https://img.shields.io/badge/-Gmail-1c1717?style=for-the-badge&logo=Gmail&logoColor=ffb4a9" alt="Gmail" />
   </a>
   <a href="https://x.com/MohdRafey72" target="_blank">
-    <img src="https://img.shields.io/badge/-Twitter-1DA1F2?style=for-the-badge&logo=Twitter&logoColor=white" alt="Twitter" />
+    <img src="https://img.shields.io/badge/-X-1c1717?style=for-the-badge&logo=x&logoColor=ffb4a9" alt="X" />
   </a>
   <a href="https://github.com/mohdrafey1" target="_blank">
-    <img src="https://img.shields.io/badge/-GitHub-181717?style=for-the-badge&logo=GitHub&logoColor=white" alt="GitHub" />
+    <img src="https://img.shields.io/badge/-GitHub-1c1717?style=for-the-badge&logo=GitHub&logoColor=ffb4a9" alt="GitHub" />
   </a>
 </p>
 

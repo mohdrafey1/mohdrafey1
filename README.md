@@ -190,56 +190,54 @@
 </p>
 
 <!--START_SECTION:waqt-->
-⏱️ **This Week I Spent 54 hrs 50 mins Coding** · daily average 9 hrs 8 mins
+⏱️ **This Week I Spent 41 hrs 53 mins Coding** · daily average 8 hrs 22 mins
 
 ```text
 🕑︎ Time Zone: Asia/Kolkata
 
 💬 Programming Languages:
-Other                    37 hrs 2 mins       █████████████████░░░░░░░░   67.56 %
-TypeScript               8 hrs 21 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.24 %
-Markdown                 6 hrs 36 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.05 %
-HTML                     1 hr 29 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   02.73 %
-JavaScript               34 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.04 %
+Other                    24 hrs 38 mins      ███████████████░░░░░░░░░░   58.83 %
+TypeScript               8 hrs 14 mins       █████░░░░░░░░░░░░░░░░░░░░   19.66 %
+Markdown                 6 hrs 14 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.92 %
+HTML                     1 hr 29 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.58 %
+JavaScript               34 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.36 %
 
 🔥 Editors:
-Claude Code              30 hrs 24 mins      ██████████████░░░░░░░░░░░   55.47 %
-Chrome                   20 hrs 33 mins      █████████░░░░░░░░░░░░░░░░   37.49 %
-Slack                    1 hr 51 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.38 %
-VS Code                  54 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.66 %
-Docker Desktop           53 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.61 %
+Claude Code              23 hrs 15 mins      ██████████████░░░░░░░░░░░   55.52 %
+Chrome                   15 hrs 39 mins      █████████░░░░░░░░░░░░░░░░   37.36 %
+Slack                    1 hr 47 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.29 %
+VS Code                  52 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.09 %
+Terminal                 13 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.52 %
 
 🐱‍💻 Projects:
-urbanarena               22 hrs 59 mins      ██████████░░░░░░░░░░░░░░░   41.95 %
-<<LAST_PROJECT>>         12 hrs 29 mins      ██████░░░░░░░░░░░░░░░░░░░   22.80 %
-urban-arena              6 hrs 27 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.78 %
-trinity                  2 hrs 28 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   04.50 %
-rafeyportfolio           2 hrs 10 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   03.96 %
+urbanarena               16 hrs              ██████████░░░░░░░░░░░░░░░   38.23 %
+<<LAST_PROJECT>>         6 hrs 48 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.27 %
+urban-arena              6 hrs 27 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.43 %
+trinity                  2 hrs 28 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.90 %
+rafeyportfolio           2 hrs 10 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.19 %
 ```
 
 **I'm a Daytime Coder ☀️**
 
 ```text
-🌞 Morning               8 hrs               ████░░░░░░░░░░░░░░░░░░░░░   14.61 %
-🌆 Daytime               25 hrs 53 mins      ████████████░░░░░░░░░░░░░   47.23 %
-🌃 Evening               11 hrs 24 mins      █████░░░░░░░░░░░░░░░░░░░░   20.82 %
-🌙 Night                 9 hrs 30 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.35 %
+🌞 Morning               5 hrs 34 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.31 %
+🌆 Daytime               22 hrs 25 mins      █████████████░░░░░░░░░░░░   53.55 %
+🌃 Evening               6 hrs 46 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.19 %
+🌙 Night                 7 hrs 6 mins        ████░░░░░░░░░░░░░░░░░░░░░   16.95 %
 ```
 
 🤖 **AI Coding This Week**
 
 ```text
-⏱ AI agent time: 34 hrs 35 mins (63.1% of coding)
-✍️ 7,162 lines by AI, 7 by hand (100% AI)
-🔤 19,645,421 input tokens, 2,548,749 output tokens
-🧠 31 sessions, 264 prompts
+⏱ AI agent time: 27 hrs 9 mins (64.8% of coding)
+✍️ 6,399 lines by AI, 7 by hand (100% AI)
+🔤 12,390,879 input tokens, 1,643,930 output tokens
+🧠 27 sessions, 228 prompts
 
-Opus 5.5                 30 hrs 26 mins      █████████████████████████   100.00 %
+Opus 5.5                 23 hrs 17 mins      █████████████████████████   100.00 %
 ```
 
-🔥 **14-day coding streak** (longest: 47 days)
-
-<sub>Tracked with [Waqt](https://github.com/mohdrafey1/waqt) · [see more](https://waqt.rafey.space/profile/) · updated 2026-12-05 20:40 UTC</sub>
+<sub>Tracked with [Waqt](https://github.com/mohdrafey1/waqt) · [see more](https://waqt.rafey.space/profile/) · updated 2026-12-06 20:42 UTC</sub>
 <!--END_SECTION:waqt-->
 
 

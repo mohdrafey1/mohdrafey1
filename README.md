@@ -190,57 +190,57 @@
 </p>
 
 <!--START_SECTION:waqt-->
-⏱️ **This Week I Spent 45 hrs 22 mins Coding** · daily average 6 hrs 28 mins
+⏱️ **This Week I Spent 52 hrs 43 mins Coding** · daily average 7 hrs 31 mins
 
 ```text
 🕑︎ Time Zone: Asia/Kolkata
 
 💬 Programming Languages:
-Other                    27 hrs 42 mins      ███████████████░░░░░░░░░░   61.06 %
-TypeScript               10 hrs 40 mins      ██████░░░░░░░░░░░░░░░░░░░   23.53 %
-Markdown                 6 hrs 22 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.04 %
-Bash                     16 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.61 %
-YAML                     14 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.52 %
+Other                    33 hrs 55 mins      ████████████████░░░░░░░░░   64.36 %
+TypeScript               10 hrs 56 mins      █████░░░░░░░░░░░░░░░░░░░░   20.76 %
+Markdown                 6 hrs 30 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.36 %
+Bash                     58 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.86 %
+YAML                     14 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.44 %
 
 🔥 Editors:
-Chrome                   21 hrs 53 mins      ████████████░░░░░░░░░░░░░   48.25 %
-Claude Code              14 hrs 39 mins      ████████░░░░░░░░░░░░░░░░░   32.32 %
-Savant                   6 hrs 1 min         ███░░░░░░░░░░░░░░░░░░░░░░   13.27 %
-Slack                    1 hr 51 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.09 %
-VS Code                  34 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.28 %
+Chrome                   23 hrs 1 min        ███████████░░░░░░░░░░░░░░   43.66 %
+Claude Code              16 hrs 49 mins      ████████░░░░░░░░░░░░░░░░░   31.90 %
+Savant                   9 hrs 37 mins       █████░░░░░░░░░░░░░░░░░░░░   18.25 %
+Slack                    2 hrs               █░░░░░░░░░░░░░░░░░░░░░░░░   03.80 %
+VS Code                  44 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.39 %
 
 🐱‍💻 Projects:
-allmight                 10 hrs 9 mins       ██████░░░░░░░░░░░░░░░░░░░   22.41 %
-urban-arena              10 hrs 7 mins       ██████░░░░░░░░░░░░░░░░░░░   22.34 %
-imo-recharge             5 hrs 41 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.56 %
-<<LAST_PROJECT>>         4 hrs 9 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.17 %
-urbanarena               3 hrs 55 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.65 %
+allmight                 14 hrs 29 mins      ███████░░░░░░░░░░░░░░░░░░   27.50 %
+urban-arena              10 hrs 7 mins       █████░░░░░░░░░░░░░░░░░░░░   19.22 %
+imo-recharge             5 hrs 58 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.32 %
+<<LAST_PROJECT>>         4 hrs 23 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.33 %
+urbanarena               3 hrs 55 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.44 %
 ```
 
 **I'm a Daytime Coder ☀️**
 
 ```text
-🌞 Morning               5 hrs 16 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.62 %
-🌆 Daytime               24 hrs 3 mins       █████████████░░░░░░░░░░░░   53.03 %
-🌃 Evening               10 hrs 26 mins      ██████░░░░░░░░░░░░░░░░░░░   23.00 %
-🌙 Night                 5 hrs 36 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.35 %
+🌞 Morning               5 hrs 42 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.84 %
+🌆 Daytime               30 hrs 3 mins       ██████████████░░░░░░░░░░░   57.02 %
+🌃 Evening               11 hrs 20 mins      █████░░░░░░░░░░░░░░░░░░░░   21.51 %
+🌙 Night                 5 hrs 36 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.62 %
 ```
 
 🤖 **AI Coding This Week**
 
 ```text
-⏱ AI agent time: 24 hrs 58 mins (55% of coding)
-✍️ 5,002 lines by AI, 4 by hand (100% AI)
-🔤 11,506,314 input tokens, 1,753,956 output tokens
-🧠 31 sessions, 196 prompts
+⏱ AI agent time: 31 hrs 36 mins (59.9% of coding)
+✍️ 5,532 lines by AI, 4 by hand (100% AI)
+🔤 15,804,731 input tokens, 2,525,085 output tokens
+🧠 46 sessions, 298 prompts
 
-Opus 5.5                 14 hrs 30 mins      ████████████████████████░   97.56 %
-Opus 4.8                 21 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.44 %
+Opus 5.5                 16 hrs 46 mins      ████████████████████████░   97.88 %
+Opus 4.8                 21 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.12 %
 ```
 
 🔥 **11-day coding streak** (longest: 47 days)
 
-<sub>Tracked with [Waqt](https://github.com/mohdrafey1/waqt) · [see more](https://waqt.rafey.space/profile/) · updated 2026-12-17 06:05 UTC</sub>
+<sub>Tracked with [Waqt](https://github.com/mohdrafey1/waqt) · [see more](https://waqt.rafey.space/profile/) · updated 2026-12-17 13:25 UTC</sub>
 <!--END_SECTION:waqt-->
 
 

@@ -247,7 +247,7 @@ GPT 5.6-sol-high         2 secs              ░░░░░░░░░░░�
 
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-657%20hrs%2055%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-658%20hrs%2035%20mins-blue?style=flat)
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-641%20hrs%2048%20mins-blue?style=flat)
 
@@ -257,7 +257,7 @@ GPT 5.6-sol-high         2 secs              ░░░░░░░░░░░�
 
 > 📦 249.0 kB Used in GitHub's Storage 
  > 
-> 🏆 3,725 Contributions in the Year 2026
+> 🏆 3,726 Contributions in the Year 2026
  > 
 > 💼 Opted to Hire
  > 
@@ -268,8 +268,8 @@ GPT 5.6-sol-high         2 secs              ░░░░░░░░░░░�
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                2346 commits        █░░░░░░░░░░░░░░░░░░░░░░░░   05.44 % 
-🌆 Daytime                15825 commits       █████████░░░░░░░░░░░░░░░░   36.73 % 
+🌞 Morning                2347 commits        █░░░░░░░░░░░░░░░░░░░░░░░░   05.45 % 
+🌆 Daytime                15825 commits       █████████░░░░░░░░░░░░░░░░   36.72 % 
 🌃 Evening                15530 commits       █████████░░░░░░░░░░░░░░░░   36.04 % 
 🌙 Night                  9389 commits        █████░░░░░░░░░░░░░░░░░░░░   21.79 % 
 ```
@@ -281,7 +281,7 @@ Tuesday                  4558 commits        ███░░░░░░░░�
 Wednesday                4939 commits        ███░░░░░░░░░░░░░░░░░░░░░░   11.46 % 
 Thursday                 3541 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   08.22 % 
 Friday                   3255 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   07.55 % 
-Saturday                 12222 commits       ███████░░░░░░░░░░░░░░░░░░   28.36 % 
+Saturday                 12223 commits       ███████░░░░░░░░░░░░░░░░░░   28.37 % 
 Sunday                   10601 commits       ██████░░░░░░░░░░░░░░░░░░░   24.60 % 
 ```
 
@@ -292,52 +292,52 @@ Sunday                   10601 commits       ██████░░░░░�
 🕑︎ Time Zone: Asia/Kolkata
 
 💬 Programming Languages: 
-Other                    28 hrs 26 mins      ███████████████░░░░░░░░░░   58.37 % 
-Markdown                 6 hrs 40 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.68 % 
-Bash                     4 hrs 14 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.72 % 
-TypeScript               2 hrs 51 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.88 % 
-Python                   2 hrs 27 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.06 % 
+Other                    22 hrs 30 mins      ██████████████░░░░░░░░░░░   57.97 % 
+Markdown                 6 hrs 46 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.44 % 
+Python                   2 hrs 27 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.35 % 
+TypeScript               1 hr 54 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.93 % 
+CSS                      1 hr 50 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.74 % 
 
 🔥 Editors: 
-VS Code                  18 hrs 31 mins      ██████████░░░░░░░░░░░░░░░   38.02 % 
-Claude Code              15 hrs 22 mins      ████████░░░░░░░░░░░░░░░░░   31.57 % 
-Chrome                   11 hrs 14 mins      ██████░░░░░░░░░░░░░░░░░░░   23.08 % 
-Slack                    2 hrs 44 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.62 % 
-OpenCode                 37 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.29 % 
+VS Code                  12 hrs 2 mins       ████████░░░░░░░░░░░░░░░░░   30.99 % 
+Chrome                   11 hrs 49 mins      ████████░░░░░░░░░░░░░░░░░   30.47 % 
+Claude Code              11 hrs 23 mins      ███████░░░░░░░░░░░░░░░░░░   29.34 % 
+Slack                    2 hrs 44 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.04 % 
+OpenCode                 37 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.62 % 
 
 🐱‍💻 Projects: 
-allmight                 30 hrs 21 mins      ████████████████░░░░░░░░░   62.32 % 
-imo-panel                7 hrs 49 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.05 % 
-Imo-Recharge             2 hrs 10 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   04.46 % 
-urban-arena              1 hr 54 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.92 % 
-imo-recharge-bd          1 hr 29 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.07 % 
+allmight                 21 hrs 26 mins      ██████████████░░░░░░░░░░░   55.21 % 
+imo-panel                9 hrs 2 mins        ██████░░░░░░░░░░░░░░░░░░░   23.29 % 
+urban-arena              1 hr 54 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.92 % 
+Imo-Recharge             1 hr 40 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.32 % 
+imo-recharge-bd          1 hr 29 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.85 % 
 
 💻 Operating System: 
-Mac                      48 hrs 43 mins      █████████████████████████   100.00 % 
+Mac                      38 hrs 49 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 40 hrs 29 mins (83.1%)
+⏱ AI Coding Time: 29 hrs 53 mins (76.97%)
 
-✍️ 11,433 lines written by AI, 1 lines written by hand (99.99% AI-written)
+✍️ 6,056 lines written by AI, 1 lines written by hand (99.98% AI-written)
 
-🔤 30,724,255 Input Tokens, 5,260,476 Output Tokens
+🔤 24,045,055 Input Tokens, 4,108,296 Output Tokens
 
-💵 $3829.36 Estimated AI Cost This Week
+💵 $2915.00 Estimated AI Cost This Week
 
-🧠 53 AI Sessions, 384 AI Prompts
+🧠 42 AI Sessions, 307 AI Prompts
 
-Opus                     12,617 lines        █████████████████████████   100.00 % 
+Opus                     7,218 lines         █████████████████████████   100.00 % 
 Savant                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 99.99% of written lines came from AI
-📄 Detailed Prompter — average 1,043 characters per prompt
+🤖 AI-Driven — 99.98% of written lines came from AI
+📄 Detailed Prompter — average 802 characters per prompt
 🔁 Iterative Prompter — average 7 prompts per session
-🚀 High AI Trust — 0.02% of changed lines were hand-edited
+🚀 High AI Trust — 0.04% of changed lines were hand-edited
 ```
 
 **I Mostly Code in JavaScript** 
@@ -353,7 +353,7 @@ Python                   1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 25/12/2026 23:19:50 UTC
+ Last Updated on 26/12/2026 22:24:12 UTC
 <!--END_SECTION:waka-->
 
 ## 📫 Connect With Me
